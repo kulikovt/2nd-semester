@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО «Muds» — Элитный воздух</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="header" id="top">
+    <div class="container nav-wrapper">
+        <div class="logo">ООО «MUDS»</div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="shop.html" class="nav-link-active">Каталог воздуха</a>
+            <a href="form.html" class="nav-link">Форма</a>
+            <a href="program.html" class="nav-link">О студенте и ОП</a>
+        </nav>
+    </div>
+</header>
+    <main class="container">
+        <aside class="anchor-nav">
+            <span>Навигация по странице:</span>
+            <a href="#catalog-sec">1. Ассортимент</a>
+            <a href="#delivery-sec">2. Условия получения</a>
+        </aside>
+
+        <section id="catalog-sec">
+            <h1>Каталог элитного воздуха</h1>
+            <p class="subtitle">Цены установлены с учётом НДС и налога на воздух</p>
+          
+            <form action="https://www.bing.com/search" method="GET" target="_blank">
+                <input type="hidden" name="q" value="search">
+
+                <ul id="node_for_insert" class="grid-cards"></ul>
+                
+                <div style="margin-top: 25px;">
+                    <button type="submit" class="btn-submit">Оформить заказ из каталога</button>
+                </div>
+            </form>
+
+            <a href="#top" class="back-top">К началу страницы</a>
+        </section>
+
+        <section id="delivery-sec" class="content-block" style="margin-top: 30px;">
+            <h2>Условия получения</h2>
+            <p>Приобретение услуги на данном сайте не создаёт обязанности у продавца к выполнению обязательств. Получение товара не гарантировано, риски при совершении действий несёт покупатель. продавец не несёт ответственности за обман контрагента. Совершая покупку, покупатель оказывается от своей правоспособности, несмотря на запрет Гражданского Кодекса РФ. Дальнейшее судебное разбирательство с участием продавца не предусмотрено и ведёт к потере прав требования у покупателя, а также необходимости выплаты компенсации в размере 100 заработных плат покупателя.</p>
+            <a href="#top" class="back-top">К началу страницы</a>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">© 2026 ООО «Muds».</div>
+    </footer>
+    <script src="js/shop.js"></script>
+</body>
+</html>

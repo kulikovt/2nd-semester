@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ООО «Muds» — Элитный воздух</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header class="header" id="top">
+    <div class="container nav-wrapper">
+        <div class="logo">ООО «MUDS»</div>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Главная</a>
+            <a href="shop.html" class="nav-link">Каталог воздуха</a>
+            <a href="form.html" class="nav-link-active">Форма</a>
+            <a href="program.html" class="nav-link">О студенте и ОП</a>
+        </nav>
+    </div>
+</header>
+
+        <main class="container">
+        <h1>Заявка на вступление в команду</h1>
+
+    <form action="https://www.bing.com/search" method="GET" target="_blank">
+    <div class="form-group">
+        <label for="customer_name">Ваше имя:</label>
+        <input type="text" id="customer_name" name="customer_name" value="Иван Иванов" required>
+    </div>
+
+        <input type="hidden" name="q" value="Search" required>
+
+    <div class="form-group">
+        <label for="age">Ваш возраст</label>
+        <input type="number" id="age" name="age" value="18" min="1" max="100" required>
+    </div>
+
+    <div class="form-group">
+        <span>Желаемая профессия:</span>
+        <label>
+            <input type="radio" name="profession" value="Сборщик_воздуха" checked> Сборщик воздуха
+        </label>
+        <label>
+            <input type="radio" name="profession" value="Менеджер_по_продажам"> Менеджер по продажам
+        </label>
+        <label>
+            <input type="radio" name="profession" value="Профессионал-профессионал"> Профессионал-перераспределитель
+        </label>
+    </div>
+
+    <div class="form-group">
+        <label for="phone">Ваш номер телефона</label>
+            <input type="tel" id="phone" name="phonenumber" value="+79324205192" required inputmode="numeric">
+    </div>
+
+    <div class="form-group">
+        <span>Откуда вы узнали о нас?</span>
+        <label>
+            <input type="checkbox" name="info" value="friends" checked> От друзей
+        </label>
+        <label>
+            <input type="checkbox" name="info" value="social_media"> Социальный сети
+        </label>
+        <label>
+            <input type="checkbox" name="info" value="Ads"> Рекламные ролики
+        </label>
+        <label>
+            <input type="checkbox" name="info" value="other"> Иное
+        </label>
+    </div>
+
+    <button type="submit" class="btn-submit">Найти и заказать в Bing</button>
+</form>
+    </main>
+
+    <footer class="footer">
+        <div class="container">© 2026 ООО «Muds».</div>
+    </footer>
+</body>
+</html>

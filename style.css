@@ -157,4 +157,8 @@ main {
         flex-direction: column;
         align-items: flex-start;
     }
+    .main-nav {
+        flex-direction: column;
+        width: 100%;
+    }
 }

@@ -152,3 +152,9 @@ main {
     cursor: pointer;
     font-weight: 600;
 }
+@media (max-width: 600px) {
+    .nav-wrapper {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
